@@ -1,93 +1,62 @@
 **User:**
 
-id, int, not null primary
+| column_name     | data type | details              |
+|-----------------|-----------|----------------------|
+| id              | int       | not_null primary key |
+| email           | string    | not_null             |
+| username        | string    | not_null             |
+| password_digest | string    | not_null             |
+| session_token   | string    | not_null             |
+| friend_id       | int       | foreign_key          |
+| timestamps      | date      |                      |
 
 
-email, string, not_null, unique
-
-
-username, string, not_null
-
-
-password_digest, string, not null
-
-
-session_token, string, not null, unique
-
-
-friend_id, int, foreign_key
-
-
-has_many :photos, as => :photoable
-
-
-timestamps
+index on username unique: true,   index on friend_id
 
 
 **Restaurants:**
 
 
-name, string, not_null
+| column_name     | data type | details              |
+|-----------------|-----------|----------------------|
+| id              | int       | not_null primary key |
+| location        | string    | not_null             |
+| name            | string    | not_null             |
+| owner_id        | int       | not_null  foreign key|
+| location        | string    | not_null             |
+| image_thumbnail | string    |                      |
+| opening_time    | time      | not_null             |
+| closing_time    | time      | not_null             |
+| website         | string    |                      |
+| phone_number    | string    |                      | 
+| timestamps      | date      |                      |
 
 
-id, int, not null primary key
-
-
-owner_id, not_null, foreign_key index
-
-
-location, string, not_null
-
-
-image_thumbnail, string
-
-
-open_time, time, not_null
-
-
-closing_time, time, not_null
-
-
-has_many :photos, as => :photoable
-
-
-website, string
-
-
-phone_number, string
-
-
-timestamps
+index owner_id
 
 
 **Photos:**
 
+| column_name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | int       | not_null primary key      |
+| image_url       | string    | not_null                  |
+| photoable       | references| polymorphic:true index: true |
+| timestamps      | date      |                           |
 
-image_url: string, not_null
-
-
-photoable, references, polymorphic: true, index: true
-
-
-timestamps
-
+polymorphic association with user and restaurant
 
 **Reviews:**
 
 
-rating, int, not null
+| column_name     | data type | details              |
+|-----------------|-----------|----------------------|
+| id              | int       | not_null primary key |
+| rating          | int       | not_null             |
+| user_id         | int       | not_null foreign_key |
+| restaurant_id   | int       | not_null foreign_key |
+| title           | string    |                      |
+| body            | string    |                      |
+| timestamps      | date      |                      |
 
-
-user_id, int, foreign key, index
-
-
-restaurant_id, int, foreign_key, index
-
-
-timestamp
-
-
-title, string
-
-
-body, string, 
+index user_id, restaurant_id, title and body likely will be not null
