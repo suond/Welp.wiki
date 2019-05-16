@@ -7,11 +7,11 @@
 * display hours and location on the side 
 * show rating average in a star shape 
 * show reviews below restaurant
-* tagging?
+
 ### Search / filters (May 25 - May 27)
 - add search function to look for restaurant by name
 - ability to search by location
-- search by tags?
+
 ### Reviews / ratings (May 28 - May 29)
 - form to write a review
 - display all reviews for a restaurant below the restaurant info
