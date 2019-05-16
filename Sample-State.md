@@ -3,7 +3,7 @@
 entities{
   users :{
     1:{ username: "avid_eater", email: "frantic@google.com", friends_id: [2] },
-    2:{ username: "sophia_the_fatty", email: "so3@square.enix friends_id: [1] }
+    2:{ username: "sophia_esteed", email: "so3@square.enix friends_id: [1] }
    },
    
    restaurant: {
