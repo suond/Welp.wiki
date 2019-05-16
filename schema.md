@@ -7,11 +7,10 @@
 | username        | string    | not_null             |
 | password_digest | string    | not_null             |
 | session_token   | string    | not_null             |
-| friend_id       | int       | foreign_key          |
 | timestamps      | date      |                      |
 
 
-index on username unique: true,   index on friend_id
+index on username unique: true  
 
 
 **Restaurants:**
@@ -35,16 +34,18 @@ index on username unique: true,   index on friend_id
 index owner_id
 
 
-**Photos:**
+**Friends:**
 
 | column_name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | int       | not_null primary key      |
-| image_url       | string    | not_null                  |
-| photoable       | references| polymorphic:true index: true |
+| user_id         | int       | not_null foreign_key      |
+| friend_id       | int       | not_null foreign_key      |
 | timestamps      | date      |                           |
 
-polymorphic association with user and restaurant
+* index user_id, friend_id 
+* [user_id, friend_id] unique: true
+* join table between user and another user
 
 **Reviews:**
 
@@ -59,4 +60,6 @@ polymorphic association with user and restaurant
 | body            | string    |                      |
 | timestamps      | date      |                      |
 
-index user_id, restaurant_id, title and body likely will be not null
+index user_id, restaurant_id
+
+debating on requiring title and body to be required
