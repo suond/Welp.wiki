@@ -7,7 +7,7 @@
 * display hours and location on the side 
 * show rating average in a star shape 
 * show reviews below restaurant
-
+* restaurant photos collection show
 ### Search / filters (May 25 - May 27)
 - add search function to look for restaurant by name
 - ability to search by location
@@ -21,7 +21,8 @@
 - get google map api to display restaurant on map
 ###Production ReadMe(May 31)
 - a read me of the website
+#### Bonus: Friends
 #### Bonus: Mark reviews funny, cool, useful etc.
 #### Bonus: Profile
-#### Bonus: Friends
+
 
