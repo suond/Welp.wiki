@@ -19,7 +19,7 @@
 - search within review?
 ### Map (May 29- May 30)
 - get google map api to display restaurant on map
-###Production ReadMe(May 31)
+### Production ReadMe(May 31)
 - a read me of the website
 #### Bonus: Friends
 #### Bonus: Mark reviews funny, cool, useful etc.
