@@ -2,20 +2,20 @@
 * show splash or user depending on auth **InitialIndex**
 
 `/login` login
-- SessionForm
+- **SessionForm**
 
 `/signup` signup
--SessionForm
+- **SessionForm**
 
 ` restaurant/new`
- - RestaurantForm 
+ - **RestaurantForm** 
 
 
 `/restaurant/:id` restaurant show page
- - photoItem
- - restaurantIndex -- restaurantIndexItem
- - Map
- - ReviewItem
+ - **photoItem**
+ - **restaurantIndex** -> **restaurantIndexItem**
+ - **Map**
+ - **ReviewItem**
 
 `restaurant/:id/new` review creation page
-- ReviewForm( create or edit) /  
+- **ReviewForm**( create or edit) /  
