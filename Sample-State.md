@@ -9,7 +9,7 @@ entities{
    restaurant: {
 	11:{
          name: "The habit", 
-         location: "OakVille, CA", 
+         location_id: 1
          owner_id: "1", 
          image_thumbnail: "aws.store", 
          opening_time: "10:00am", 
@@ -23,6 +23,9 @@ entities{
    session: {
             1: { currentUserId: "1"}
    },
+   location: {
+    1: {restaurant_id: 1, lng: 33.2345601 , lat: -121.234318}
+  }
    reviews: {
 	3: {rating: "5", user_id: "2", restaurant_id: "11", title: "Pretty damn good", body: "lengthy review"},
 	4: {rating: "1", user_id: "1", restaurant_id: "12", title: "Actually revolting", body: "worst burger I've ever had"}
