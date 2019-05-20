@@ -2,8 +2,8 @@
 
 entities{
      users :{
-        1:{ username: "avid_eater", email: "frantic@google.com", friends_id: [2] },
-        2:{ username: "sophia_esteed", email: "so3@square.enix friends_id: [1] }
+        1:{ id: 1, username: "avid_eater", email: "frantic@google.com", friends_id: [2] },
+        2:{ id: 2, username: "sophia_esteed", email: "so3@square.enix friends_id: [1] }
      },
    
      restaurant: {
