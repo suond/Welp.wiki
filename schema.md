@@ -19,7 +19,7 @@ index on username unique: true
 | column_name     | data type | details              |
 |-----------------|-----------|----------------------|
 | id              | int       | not_null primary key |
-| location        | string    | not_null             |
+| location_id     | int       | not_null foreign_key |
 | name            | string    | not_null             |
 | owner_id        | int       | not_null  foreign key|
 | location        | string    | not_null             |
@@ -30,8 +30,18 @@ index on username unique: true
 | phone_number    | string    |                      | 
 | timestamps      | date      |                      |
 
+index owner_id, location_id
 
-index owner_id
+**Location**
+
+
+| column_name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | int       | not_null primary key      |
+| restaurant_id   | int       | not_null foreign_key      |
+| lng             | float     | not_null                  |
+| lat             | float     | not_null                  |
+| timestamps      | date      |                           |
 
 
 **Friends:**
