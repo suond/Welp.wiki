@@ -22,7 +22,6 @@ index on username unique: true
 | location_id     | int       | not_null foreign_key |
 | name            | string    | not_null             |
 | owner_id        | int       | not_null  foreign key|
-| location        | string    | not_null             |
 | image_thumbnail | string    |                      |
 | opening_time    | time      | not_null             |
 | closing_time    | time      | not_null             |
@@ -56,6 +55,7 @@ index owner_id, location_id
 * index user_id, friend_id 
 * [user_id, friend_id] unique: true
 * join table between user and another user
+* user_id, friend_id should not be identical
 
 **Reviews:**
 
