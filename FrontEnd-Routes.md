@@ -1,5 +1,5 @@
-`/` splash page 
-* show splash or user depending on auth **InitialIndex**
+`/` splash page **InitialIndex**
+* show splash or user depending on auth 
 
 `/login` login
 - **SessionForm**
@@ -17,5 +17,5 @@
  - **Map**
  - **ReviewItem**
 
-`restaurant/:id/new` review creation page
-- **ReviewForm**( create or edit) /  
+`restaurant/:id/reviews/new` review creation page
+- **ReviewForm**( create or edit) 
