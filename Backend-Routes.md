@@ -2,7 +2,7 @@
 
 ### restaurants
 - `get /` or `/restaurants` - return all restaurants listed in the database and displays them.
-- `get /restaurants/id` or `/restaurant/restaurant_name` - display more detail information for a particular restaurant
+- `get /restaurants/id` - display more detail information for a particular restaurant
 - `post /restaurants/` the route to create a restaurant/ display errors if there was a problem creating one
 - `get /restaurants/:id/edit` display the edit for a particular restaurant
 - `patch /restaurants/:id` updates an edited restaurant
@@ -14,6 +14,6 @@
 - `delete api/session` logout the user
 
 ###Reviews
-- `post /api/reviews` create a review
-- `patch /api/reviews/:id` edit a review
-- `delete /api/reviews/:id` delete a review
+- `post restaurants/:id/reviews` create a review
+- `patch restaurants/:id/reviews/:id` edit a review
+- `delete api/reviews/:id` delete a review
