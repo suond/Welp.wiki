@@ -3,7 +3,6 @@
 * design landing page and sign in/up form
 * create backend setup
 ### Business Page (May 22 - May 24)
-* unavailable on the 22nd
 * display hours and location on the side 
 * show rating average in a star shape 
 * show reviews below restaurant
