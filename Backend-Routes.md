@@ -13,7 +13,7 @@
 - `post api/session` logins the user
 - `delete api/session` logout the user
 
-### Reviews
+### reviews
 - `post restaurants/:id/reviews` create a review
 - `patch restaurants/:id/reviews/:id` edit a review
 - `delete api/reviews/:id` delete a review
