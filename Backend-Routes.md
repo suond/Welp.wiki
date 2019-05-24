@@ -1,7 +1,7 @@
 ## Backend Routes planned
 
 ### restaurants
-- `get /` or `/restaurants` - return all restaurants listed in the database and displays them.
+- `get /` - return all restaurants listed in the database and displays them.
 - `get /restaurants/:id` - display more detail information for a particular restaurant
 - `post /restaurants/` the route to create a restaurant/ display errors if there was a problem creating one
 - `get /restaurants/:id/edit` display the edit for a particular restaurant
