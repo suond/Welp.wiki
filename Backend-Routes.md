@@ -9,11 +9,11 @@
 - `delete /restaurants/:id` business is out of business
 ### users
 - `post /api/users` creates the users or displays errors if there were issues signing in
-###session
+### session
 - `post api/session` logins the user
 - `delete api/session` logout the user
 
-###Reviews
+### Reviews
 - `post restaurants/:id/reviews` create a review
 - `patch restaurants/:id/reviews/:id` edit a review
 - `delete api/reviews/:id` delete a review
